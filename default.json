@@ -93,7 +93,7 @@
     {
       "description": "Automerge base image digest updates",
       "matchDatasources": ["docker"],
-      "matchPackageNames": ["ubuntu", "debian", "rockylinux", "almalinux"],
+      "matchPackageNames": ["ubuntu", "debian", "rockylinux", "almalinux", "rust"],
       "matchUpdateTypes": ["digest"],
       "automerge": true
     }
